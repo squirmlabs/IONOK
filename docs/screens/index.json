@@ -1,0 +1,4044 @@
+[
+ {
+  "file": "machines/GND-SIN/00-HOME-HOME-1.png",
+  "group": "GND-SIN",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "GND-SIN: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/GND-SIN/01-HOME-HOME-2.png",
+  "group": "GND-SIN",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "GND-SIN: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/GND-SIN/10-SYN-SYN-1.png",
+  "group": "GND-SIN",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "GND-SIN: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/GND-SIN/11-SYN-SYN-2.png",
+  "group": "GND-SIN",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "GND-SIN: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/GND-SIN/12-SYN-SND-3.png",
+  "group": "GND-SIN",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "GND-SIN: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/GND-SIN/20-AMP-AMP-1.png",
+  "group": "GND-SIN",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "GND-SIN: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/GND-SIN/21-AMP-AMP-2.png",
+  "group": "GND-SIN",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "GND-SIN: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/GND-SIN/22-AMP-AMP-3.png",
+  "group": "GND-SIN",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "GND-SIN: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/GND-SIN/30-FILT-FILT-1.png",
+  "group": "GND-SIN",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "GND-SIN: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/GND-SIN/31-FILT-FILT-2.png",
+  "group": "GND-SIN",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "GND-SIN: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/GND-SIN/32-FILT-FILT-3.png",
+  "group": "GND-SIN",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "GND-SIN: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/GND-SIN/40-FX-FX-1.png",
+  "group": "GND-SIN",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "GND-SIN: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/GND-SIN/41-FX-DELAY-2.png",
+  "group": "GND-SIN",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "GND-SIN: FX page 2 (DELAY)"
+ },
+ {
+  "file": "machines/GND-SIN/42-FX-DSTR-3.png",
+  "group": "GND-SIN",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "GND-SIN: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/GND-SIN/43-FX-MOD-4.png",
+  "group": "GND-SIN",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "GND-SIN: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/GND-SIN/50-LFO-LFO1-1.png",
+  "group": "GND-SIN",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "GND-SIN: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/GND-SIN/51-LFO-LFO2-2.png",
+  "group": "GND-SIN",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "GND-SIN: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/GND-SIN/52-LFO-LFO3-3.png",
+  "group": "GND-SIN",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "GND-SIN: LFO page 3 (LFO3)"
+ },
+ {
+  "file": "machines/GND-SIN/53-LFO-LFO1+-4.png",
+  "group": "GND-SIN",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "GND-SIN: LFO page 4 (LFO1+)"
+ },
+ {
+  "file": "machines/GND-SIN/54-LFO-LFO2+-5.png",
+  "group": "GND-SIN",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "GND-SIN: LFO page 5 (LFO2+)"
+ },
+ {
+  "file": "machines/GND-SIN/55-LFO-LFO3+-6.png",
+  "group": "GND-SIN",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "GND-SIN: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/GND-SIN/60-ARP-ARP-1.png",
+  "group": "GND-SIN",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "GND-SIN: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/GND-SIN/61-ARP-GRIDS-2.png",
+  "group": "GND-SIN",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "GND-SIN: ARP page 2 (GRIDS)"
+ },
+ {
+  "file": "machines/GND-SIN/62-ARP-LANES-3.png",
+  "group": "GND-SIN",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "GND-SIN: ARP page 3 (LANES)"
+ },
+ {
+  "file": "machines/GND-SIN/70-GLO-TIME-1.png",
+  "group": "GND-SIN",
+  "page": "GLO",
+  "label": "TIME",
+  "sub": 1,
+  "caption": "GND-SIN: GLO page 1 (TIME)"
+ },
+ {
+  "file": "machines/GND-SIN/71-GLO-BUS-2.png",
+  "group": "GND-SIN",
+  "page": "GLO",
+  "label": "BUS",
+  "sub": 2,
+  "caption": "GND-SIN: GLO page 2 (BUS)"
+ },
+ {
+  "file": "machines/GND-SIN/72-GLO-SET-3.png",
+  "group": "GND-SIN",
+  "page": "GLO",
+  "label": "SET",
+  "sub": 3,
+  "caption": "GND-SIN: GLO page 3 (SET); same on DIGI-WAV, DRM-HATS, DRM-KICK, DRM-SNAR, FM+PAR, GND-NOIS, GND-PERC, SID-6581, VOX-6"
+ },
+ {
+  "file": "machines/GND-SIN/73-GLO-MIDI-4.png",
+  "group": "GND-SIN",
+  "page": "GLO",
+  "label": "MIDI",
+  "sub": 4,
+  "caption": "GND-SIN: GLO page 4 (MIDI); same on DRM-CYMB, DRM-HATS, DRM-SNAR, FM+PAR, FM+STAT, FX-CHORS, GND-PERC, SID-6581, SWAV-PUL, VOX-6"
+ },
+ {
+  "file": "machines/GND-SIN/74-GLO-IN-5.png",
+  "group": "GND-SIN",
+  "page": "GLO",
+  "label": "IN",
+  "sub": 5,
+  "caption": "GND-SIN: GLO page 5 (IN); same on DIGI-WAV, DRM-KICK, DRM-SNAR, FX-DYNMX, GND-NOIS, GND-PERC, SWAV-ENS, VOX-6"
+ },
+ {
+  "file": "machines/GND-SIN/75-GLO-PLAY-6.png",
+  "group": "GND-SIN",
+  "page": "GLO",
+  "label": "PLAY",
+  "sub": 6,
+  "caption": "GND-SIN: GLO page 6 (PLAY); same on DIGI-WAV, DRM-CYMB, DRM-HATS, DRM-KICK, DRM-SNAR, FM+PAR, GND-PERC, SID-6581, SWAV-PUL, VOX-6"
+ },
+ {
+  "file": "machines/GND-SIN/76-GLO-HELP-7.png",
+  "group": "GND-SIN",
+  "page": "GLO",
+  "label": "HELP",
+  "sub": 7,
+  "caption": "GND-SIN: GLO page 7 (HELP); same on DIGI-WAV, DRM-HATS, DRM-KICK, DRM-SNAR, FM+PAR, GND-NOIS, GND-PERC, SID-6581, VOX-6"
+ },
+ {
+  "file": "machines/GND-PERC/00-HOME-HOME-1.png",
+  "group": "GND-PERC",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "GND-PERC: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/GND-PERC/01-HOME-HOME-2.png",
+  "group": "GND-PERC",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "GND-PERC: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/GND-PERC/10-SYN-SYN-1.png",
+  "group": "GND-PERC",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "GND-PERC: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/GND-PERC/11-SYN-SYN-2.png",
+  "group": "GND-PERC",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "GND-PERC: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/GND-PERC/12-SYN-SND-3.png",
+  "group": "GND-PERC",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "GND-PERC: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/GND-PERC/20-AMP-AMP-1.png",
+  "group": "GND-PERC",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "GND-PERC: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/GND-PERC/21-AMP-AMP-2.png",
+  "group": "GND-PERC",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "GND-PERC: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/GND-PERC/22-AMP-AMP-3.png",
+  "group": "GND-PERC",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "GND-PERC: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/GND-PERC/30-FILT-FILT-1.png",
+  "group": "GND-PERC",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "GND-PERC: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/GND-PERC/31-FILT-FILT-2.png",
+  "group": "GND-PERC",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "GND-PERC: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/GND-PERC/32-FILT-FILT-3.png",
+  "group": "GND-PERC",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "GND-PERC: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/GND-PERC/40-FX-FX-1.png",
+  "group": "GND-PERC",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "GND-PERC: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/GND-PERC/41-FX-DELAY-2.png",
+  "group": "GND-PERC",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "GND-PERC: FX page 2 (DELAY)"
+ },
+ {
+  "file": "machines/GND-PERC/42-FX-DSTR-3.png",
+  "group": "GND-PERC",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "GND-PERC: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/GND-PERC/43-FX-MOD-4.png",
+  "group": "GND-PERC",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "GND-PERC: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/GND-PERC/50-LFO-LFO1-1.png",
+  "group": "GND-PERC",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "GND-PERC: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/GND-PERC/51-LFO-LFO2-2.png",
+  "group": "GND-PERC",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "GND-PERC: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/GND-PERC/52-LFO-LFO3-3.png",
+  "group": "GND-PERC",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "GND-PERC: LFO page 3 (LFO3)"
+ },
+ {
+  "file": "machines/GND-PERC/53-LFO-LFO1+-4.png",
+  "group": "GND-PERC",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "GND-PERC: LFO page 4 (LFO1+); same on GND-NOIS"
+ },
+ {
+  "file": "machines/GND-PERC/54-LFO-LFO2+-5.png",
+  "group": "GND-PERC",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "GND-PERC: LFO page 5 (LFO2+)"
+ },
+ {
+  "file": "machines/GND-PERC/55-LFO-LFO3+-6.png",
+  "group": "GND-PERC",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "GND-PERC: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/GND-PERC/60-ARP-ARP-1.png",
+  "group": "GND-PERC",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "GND-PERC: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/GND-PERC/61-ARP-GRIDS-2.png",
+  "group": "GND-PERC",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "GND-PERC: ARP page 2 (GRIDS)"
+ },
+ {
+  "file": "machines/GND-PERC/62-ARP-LANES-3.png",
+  "group": "GND-PERC",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "GND-PERC: ARP page 3 (LANES); same on GND-NOIS"
+ },
+ {
+  "file": "machines/GND-PERC/70-GLO-TIME-1.png",
+  "group": "GND-PERC",
+  "page": "GLO",
+  "label": "TIME",
+  "sub": 1,
+  "caption": "GND-PERC: GLO page 1 (TIME); same on DIGI-WAV, DRM-CYMB, DRM-HATS, DRM-KICK, DRM-SNAR, FM+PAR, SID-6581, SWAV-PUL, VOX-6"
+ },
+ {
+  "file": "machines/GND-PERC/71-GLO-BUS-2.png",
+  "group": "GND-PERC",
+  "page": "GLO",
+  "label": "BUS",
+  "sub": 2,
+  "caption": "GND-PERC: GLO page 2 (BUS); same on DRM-CYMB, DRM-HATS, DRM-SNAR, FM+DYN, FM+PAR, FM+STAT, FX-CHORS, SID-6581, SWAV-PUL, VOX-6"
+ },
+ {
+  "file": "machines/SID-6581/00-HOME-HOME-1.png",
+  "group": "SID-6581",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "SID-6581: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/SID-6581/01-HOME-HOME-2.png",
+  "group": "SID-6581",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "SID-6581: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/SID-6581/10-SYN-SYN-1.png",
+  "group": "SID-6581",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "SID-6581: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/SID-6581/11-SYN-SYN-2.png",
+  "group": "SID-6581",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "SID-6581: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/SID-6581/12-SYN-SND-3.png",
+  "group": "SID-6581",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "SID-6581: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/SID-6581/20-AMP-AMP-1.png",
+  "group": "SID-6581",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "SID-6581: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/SID-6581/21-AMP-AMP-2.png",
+  "group": "SID-6581",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "SID-6581: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/SID-6581/22-AMP-AMP-3.png",
+  "group": "SID-6581",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "SID-6581: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/SID-6581/30-FILT-FILT-1.png",
+  "group": "SID-6581",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "SID-6581: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/SID-6581/31-FILT-FILT-2.png",
+  "group": "SID-6581",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "SID-6581: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/SID-6581/32-FILT-FILT-3.png",
+  "group": "SID-6581",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "SID-6581: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/SID-6581/40-FX-FX-1.png",
+  "group": "SID-6581",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "SID-6581: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/SID-6581/41-FX-DELAY-2.png",
+  "group": "SID-6581",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "SID-6581: FX page 2 (DELAY)"
+ },
+ {
+  "file": "machines/SID-6581/42-FX-DSTR-3.png",
+  "group": "SID-6581",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "SID-6581: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/SID-6581/43-FX-MOD-4.png",
+  "group": "SID-6581",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "SID-6581: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/SID-6581/50-LFO-LFO1-1.png",
+  "group": "SID-6581",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "SID-6581: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/SID-6581/51-LFO-LFO2-2.png",
+  "group": "SID-6581",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "SID-6581: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/SID-6581/52-LFO-LFO3-3.png",
+  "group": "SID-6581",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "SID-6581: LFO page 3 (LFO3)"
+ },
+ {
+  "file": "machines/SID-6581/53-LFO-LFO1+-4.png",
+  "group": "SID-6581",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "SID-6581: LFO page 4 (LFO1+)"
+ },
+ {
+  "file": "machines/SID-6581/54-LFO-LFO2+-5.png",
+  "group": "SID-6581",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "SID-6581: LFO page 5 (LFO2+)"
+ },
+ {
+  "file": "machines/SID-6581/55-LFO-LFO3+-6.png",
+  "group": "SID-6581",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "SID-6581: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/SID-6581/60-ARP-ARP-1.png",
+  "group": "SID-6581",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "SID-6581: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/SID-6581/61-ARP-GRIDS-2.png",
+  "group": "SID-6581",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "SID-6581: ARP page 2 (GRIDS)"
+ },
+ {
+  "file": "machines/SID-6581/62-ARP-LANES-3.png",
+  "group": "SID-6581",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "SID-6581: ARP page 3 (LANES)"
+ },
+ {
+  "file": "machines/SID-6581/74-GLO-IN-5.png",
+  "group": "SID-6581",
+  "page": "GLO",
+  "label": "IN",
+  "sub": 5,
+  "caption": "SID-6581: GLO page 5 (IN); same on DRM-CYMB, DRM-HATS, FM+DYN, FM+PAR, FM+STAT, FX-CHORS, FX-RING, SWAV-PUL, SWAV-SAW"
+ },
+ {
+  "file": "machines/FM+STAT/00-HOME-HOME-1.png",
+  "group": "FM+STAT",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "FM+STAT: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/FM+STAT/01-HOME-HOME-2.png",
+  "group": "FM+STAT",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "FM+STAT: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/FM+STAT/10-SYN-SYN-1.png",
+  "group": "FM+STAT",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "FM+STAT: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/FM+STAT/11-SYN-SYN-2.png",
+  "group": "FM+STAT",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "FM+STAT: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/FM+STAT/12-SYN-SND-3.png",
+  "group": "FM+STAT",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "FM+STAT: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/FM+STAT/20-AMP-AMP-1.png",
+  "group": "FM+STAT",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "FM+STAT: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/FM+STAT/21-AMP-AMP-2.png",
+  "group": "FM+STAT",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "FM+STAT: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/FM+STAT/22-AMP-AMP-3.png",
+  "group": "FM+STAT",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "FM+STAT: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/FM+STAT/30-FILT-FILT-1.png",
+  "group": "FM+STAT",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "FM+STAT: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/FM+STAT/31-FILT-FILT-2.png",
+  "group": "FM+STAT",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "FM+STAT: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/FM+STAT/32-FILT-FILT-3.png",
+  "group": "FM+STAT",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "FM+STAT: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/FM+STAT/40-FX-FX-1.png",
+  "group": "FM+STAT",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "FM+STAT: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/FM+STAT/41-FX-DELAY-2.png",
+  "group": "FM+STAT",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "FM+STAT: FX page 2 (DELAY)"
+ },
+ {
+  "file": "machines/FM+STAT/42-FX-DSTR-3.png",
+  "group": "FM+STAT",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "FM+STAT: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/FM+STAT/43-FX-MOD-4.png",
+  "group": "FM+STAT",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "FM+STAT: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/FM+STAT/50-LFO-LFO1-1.png",
+  "group": "FM+STAT",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "FM+STAT: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/FM+STAT/51-LFO-LFO2-2.png",
+  "group": "FM+STAT",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "FM+STAT: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/FM+STAT/52-LFO-LFO3-3.png",
+  "group": "FM+STAT",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "FM+STAT: LFO page 3 (LFO3)"
+ },
+ {
+  "file": "machines/FM+STAT/53-LFO-LFO1+-4.png",
+  "group": "FM+STAT",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "FM+STAT: LFO page 4 (LFO1+)"
+ },
+ {
+  "file": "machines/FM+STAT/54-LFO-LFO2+-5.png",
+  "group": "FM+STAT",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "FM+STAT: LFO page 5 (LFO2+)"
+ },
+ {
+  "file": "machines/FM+STAT/55-LFO-LFO3+-6.png",
+  "group": "FM+STAT",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "FM+STAT: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/FM+STAT/60-ARP-ARP-1.png",
+  "group": "FM+STAT",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "FM+STAT: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/FM+STAT/61-ARP-GRIDS-2.png",
+  "group": "FM+STAT",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "FM+STAT: ARP page 2 (GRIDS)"
+ },
+ {
+  "file": "machines/FM+STAT/62-ARP-LANES-3.png",
+  "group": "FM+STAT",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "FM+STAT: ARP page 3 (LANES)"
+ },
+ {
+  "file": "machines/FM+STAT/70-GLO-TIME-1.png",
+  "group": "FM+STAT",
+  "page": "GLO",
+  "label": "TIME",
+  "sub": 1,
+  "caption": "FM+STAT: GLO page 1 (TIME); same on FM+DYN, FX-CHORS, FX-DYNMX, FX-RING, GND-NOIS, SWAV-ENS, SWAV-SAW"
+ },
+ {
+  "file": "machines/FM+STAT/72-GLO-SET-3.png",
+  "group": "FM+STAT",
+  "page": "GLO",
+  "label": "SET",
+  "sub": 3,
+  "caption": "FM+STAT: GLO page 3 (SET); same on DRM-CYMB, FM+DYN, FX-CHORS, FX-DYNMX, FX-RING, SWAV-ENS, SWAV-PUL, SWAV-SAW"
+ },
+ {
+  "file": "machines/FM+STAT/75-GLO-PLAY-6.png",
+  "group": "FM+STAT",
+  "page": "GLO",
+  "label": "PLAY",
+  "sub": 6,
+  "caption": "FM+STAT: GLO page 6 (PLAY); same on FM+DYN, FX-CHORS, FX-DYNMX, FX-RING, GND-NOIS, SWAV-ENS, SWAV-SAW"
+ },
+ {
+  "file": "machines/FM+STAT/76-GLO-HELP-7.png",
+  "group": "FM+STAT",
+  "page": "GLO",
+  "label": "HELP",
+  "sub": 7,
+  "caption": "FM+STAT: GLO page 7 (HELP); same on DRM-CYMB, FM+DYN, FX-CHORS, FX-DYNMX, FX-RING, SWAV-ENS, SWAV-PUL, SWAV-SAW"
+ },
+ {
+  "file": "machines/FM+DYN/00-HOME-HOME-1.png",
+  "group": "FM+DYN",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "FM+DYN: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/FM+DYN/01-HOME-HOME-2.png",
+  "group": "FM+DYN",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "FM+DYN: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/FM+DYN/10-SYN-SYN-1.png",
+  "group": "FM+DYN",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "FM+DYN: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/FM+DYN/11-SYN-SYN-2.png",
+  "group": "FM+DYN",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "FM+DYN: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/FM+DYN/12-SYN-SND-3.png",
+  "group": "FM+DYN",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "FM+DYN: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/FM+DYN/20-AMP-AMP-1.png",
+  "group": "FM+DYN",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "FM+DYN: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/FM+DYN/21-AMP-AMP-2.png",
+  "group": "FM+DYN",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "FM+DYN: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/FM+DYN/22-AMP-AMP-3.png",
+  "group": "FM+DYN",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "FM+DYN: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/FM+DYN/30-FILT-FILT-1.png",
+  "group": "FM+DYN",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "FM+DYN: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/FM+DYN/31-FILT-FILT-2.png",
+  "group": "FM+DYN",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "FM+DYN: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/FM+DYN/32-FILT-FILT-3.png",
+  "group": "FM+DYN",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "FM+DYN: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/FM+DYN/40-FX-FX-1.png",
+  "group": "FM+DYN",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "FM+DYN: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/FM+DYN/41-FX-DELAY-2.png",
+  "group": "FM+DYN",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "FM+DYN: FX page 2 (DELAY)"
+ },
+ {
+  "file": "machines/FM+DYN/42-FX-DSTR-3.png",
+  "group": "FM+DYN",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "FM+DYN: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/FM+DYN/43-FX-MOD-4.png",
+  "group": "FM+DYN",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "FM+DYN: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/FM+DYN/50-LFO-LFO1-1.png",
+  "group": "FM+DYN",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "FM+DYN: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/FM+DYN/51-LFO-LFO2-2.png",
+  "group": "FM+DYN",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "FM+DYN: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/FM+DYN/52-LFO-LFO3-3.png",
+  "group": "FM+DYN",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "FM+DYN: LFO page 3 (LFO3)"
+ },
+ {
+  "file": "machines/FM+DYN/53-LFO-LFO1+-4.png",
+  "group": "FM+DYN",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "FM+DYN: LFO page 4 (LFO1+)"
+ },
+ {
+  "file": "machines/FM+DYN/54-LFO-LFO2+-5.png",
+  "group": "FM+DYN",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "FM+DYN: LFO page 5 (LFO2+)"
+ },
+ {
+  "file": "machines/FM+DYN/55-LFO-LFO3+-6.png",
+  "group": "FM+DYN",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "FM+DYN: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/FM+DYN/60-ARP-ARP-1.png",
+  "group": "FM+DYN",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "FM+DYN: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/FM+DYN/61-ARP-GRIDS-2.png",
+  "group": "FM+DYN",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "FM+DYN: ARP page 2 (GRIDS)"
+ },
+ {
+  "file": "machines/FM+DYN/62-ARP-LANES-3.png",
+  "group": "FM+DYN",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "FM+DYN: ARP page 3 (LANES)"
+ },
+ {
+  "file": "machines/FM+DYN/73-GLO-MIDI-4.png",
+  "group": "FM+DYN",
+  "page": "GLO",
+  "label": "MIDI",
+  "sub": 4,
+  "caption": "FM+DYN: GLO page 4 (MIDI); same on DIGI-WAV, DRM-KICK, FX-DYNMX, FX-RING, GND-NOIS, SWAV-ENS, SWAV-SAW"
+ },
+ {
+  "file": "machines/SWAV-SAW/00-HOME-HOME-1.png",
+  "group": "SWAV-SAW",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "SWAV-SAW: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/SWAV-SAW/01-HOME-HOME-2.png",
+  "group": "SWAV-SAW",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "SWAV-SAW: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/SWAV-SAW/10-SYN-SYN-1.png",
+  "group": "SWAV-SAW",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "SWAV-SAW: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/SWAV-SAW/11-SYN-SYN-2.png",
+  "group": "SWAV-SAW",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "SWAV-SAW: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/SWAV-SAW/12-SYN-SND-3.png",
+  "group": "SWAV-SAW",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "SWAV-SAW: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/SWAV-SAW/20-AMP-AMP-1.png",
+  "group": "SWAV-SAW",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "SWAV-SAW: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/SWAV-SAW/21-AMP-AMP-2.png",
+  "group": "SWAV-SAW",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "SWAV-SAW: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/SWAV-SAW/22-AMP-AMP-3.png",
+  "group": "SWAV-SAW",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "SWAV-SAW: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/SWAV-SAW/30-FILT-FILT-1.png",
+  "group": "SWAV-SAW",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "SWAV-SAW: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/SWAV-SAW/31-FILT-FILT-2.png",
+  "group": "SWAV-SAW",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "SWAV-SAW: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/SWAV-SAW/32-FILT-FILT-3.png",
+  "group": "SWAV-SAW",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "SWAV-SAW: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/SWAV-SAW/40-FX-FX-1.png",
+  "group": "SWAV-SAW",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "SWAV-SAW: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/SWAV-SAW/41-FX-DELAY-2.png",
+  "group": "SWAV-SAW",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "SWAV-SAW: FX page 2 (DELAY); same on SWAV-ENS"
+ },
+ {
+  "file": "machines/SWAV-SAW/42-FX-DSTR-3.png",
+  "group": "SWAV-SAW",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "SWAV-SAW: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/SWAV-SAW/43-FX-MOD-4.png",
+  "group": "SWAV-SAW",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "SWAV-SAW: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/SWAV-SAW/50-LFO-LFO1-1.png",
+  "group": "SWAV-SAW",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "SWAV-SAW: LFO page 1 (LFO1); same on SWAV-ENS"
+ },
+ {
+  "file": "machines/SWAV-SAW/51-LFO-LFO2-2.png",
+  "group": "SWAV-SAW",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "SWAV-SAW: LFO page 2 (LFO2); same on SWAV-PUL"
+ },
+ {
+  "file": "machines/SWAV-SAW/52-LFO-LFO3-3.png",
+  "group": "SWAV-SAW",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "SWAV-SAW: LFO page 3 (LFO3); same on SWAV-ENS"
+ },
+ {
+  "file": "machines/SWAV-SAW/53-LFO-LFO1+-4.png",
+  "group": "SWAV-SAW",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "SWAV-SAW: LFO page 4 (LFO1+); same on SWAV-PUL"
+ },
+ {
+  "file": "machines/SWAV-SAW/54-LFO-LFO2+-5.png",
+  "group": "SWAV-SAW",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "SWAV-SAW: LFO page 5 (LFO2+); same on SWAV-ENS"
+ },
+ {
+  "file": "machines/SWAV-SAW/55-LFO-LFO3+-6.png",
+  "group": "SWAV-SAW",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "SWAV-SAW: LFO page 6 (LFO3+); same on SWAV-ENS"
+ },
+ {
+  "file": "machines/SWAV-SAW/60-ARP-ARP-1.png",
+  "group": "SWAV-SAW",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "SWAV-SAW: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/SWAV-SAW/61-ARP-GRIDS-2.png",
+  "group": "SWAV-SAW",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "SWAV-SAW: ARP page 2 (GRIDS); same on SWAV-ENS"
+ },
+ {
+  "file": "machines/SWAV-SAW/62-ARP-LANES-3.png",
+  "group": "SWAV-SAW",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "SWAV-SAW: ARP page 3 (LANES); same on SWAV-PUL"
+ },
+ {
+  "file": "machines/SWAV-SAW/71-GLO-BUS-2.png",
+  "group": "SWAV-SAW",
+  "page": "GLO",
+  "label": "BUS",
+  "sub": 2,
+  "caption": "SWAV-SAW: GLO page 2 (BUS); same on DIGI-WAV, DRM-KICK, FX-DYNMX, FX-RING, GND-NOIS, SWAV-ENS"
+ },
+ {
+  "file": "machines/SWAV-ENS/00-HOME-HOME-1.png",
+  "group": "SWAV-ENS",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "SWAV-ENS: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/SWAV-ENS/01-HOME-HOME-2.png",
+  "group": "SWAV-ENS",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "SWAV-ENS: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/SWAV-ENS/10-SYN-SYN-1.png",
+  "group": "SWAV-ENS",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "SWAV-ENS: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/SWAV-ENS/11-SYN-SYN-2.png",
+  "group": "SWAV-ENS",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "SWAV-ENS: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/SWAV-ENS/12-SYN-SND-3.png",
+  "group": "SWAV-ENS",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "SWAV-ENS: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/SWAV-ENS/20-AMP-AMP-1.png",
+  "group": "SWAV-ENS",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "SWAV-ENS: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/SWAV-ENS/21-AMP-AMP-2.png",
+  "group": "SWAV-ENS",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "SWAV-ENS: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/SWAV-ENS/22-AMP-AMP-3.png",
+  "group": "SWAV-ENS",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "SWAV-ENS: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/SWAV-ENS/30-FILT-FILT-1.png",
+  "group": "SWAV-ENS",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "SWAV-ENS: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/SWAV-ENS/31-FILT-FILT-2.png",
+  "group": "SWAV-ENS",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "SWAV-ENS: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/SWAV-ENS/32-FILT-FILT-3.png",
+  "group": "SWAV-ENS",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "SWAV-ENS: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/SWAV-ENS/40-FX-FX-1.png",
+  "group": "SWAV-ENS",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "SWAV-ENS: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/SWAV-ENS/42-FX-DSTR-3.png",
+  "group": "SWAV-ENS",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "SWAV-ENS: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/SWAV-ENS/43-FX-MOD-4.png",
+  "group": "SWAV-ENS",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "SWAV-ENS: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/SWAV-ENS/51-LFO-LFO2-2.png",
+  "group": "SWAV-ENS",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "SWAV-ENS: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/SWAV-ENS/53-LFO-LFO1+-4.png",
+  "group": "SWAV-ENS",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "SWAV-ENS: LFO page 4 (LFO1+)"
+ },
+ {
+  "file": "machines/SWAV-ENS/60-ARP-ARP-1.png",
+  "group": "SWAV-ENS",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "SWAV-ENS: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/SWAV-ENS/62-ARP-LANES-3.png",
+  "group": "SWAV-ENS",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "SWAV-ENS: ARP page 3 (LANES)"
+ },
+ {
+  "file": "machines/DIGI-WAV/00-HOME-HOME-1.png",
+  "group": "DIGI-WAV",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "DIGI-WAV: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/DIGI-WAV/01-HOME-HOME-2.png",
+  "group": "DIGI-WAV",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "DIGI-WAV: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/DIGI-WAV/10-SYN-SYN-1.png",
+  "group": "DIGI-WAV",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "DIGI-WAV: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/DIGI-WAV/11-SYN-SYN-2.png",
+  "group": "DIGI-WAV",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "DIGI-WAV: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/DIGI-WAV/12-SYN-BANK-3.png",
+  "group": "DIGI-WAV",
+  "page": "SYN",
+  "label": "BANK",
+  "sub": 3,
+  "caption": "DIGI-WAV: SYN page 3 (BANK)"
+ },
+ {
+  "file": "machines/DIGI-WAV/13-SYN-SND-4.png",
+  "group": "DIGI-WAV",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 4,
+  "caption": "DIGI-WAV: SYN page 4 (SND)"
+ },
+ {
+  "file": "machines/DIGI-WAV/20-AMP-AMP-1.png",
+  "group": "DIGI-WAV",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "DIGI-WAV: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/DIGI-WAV/21-AMP-AMP-2.png",
+  "group": "DIGI-WAV",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "DIGI-WAV: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/DIGI-WAV/22-AMP-AMP-3.png",
+  "group": "DIGI-WAV",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "DIGI-WAV: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/DIGI-WAV/30-FILT-FILT-1.png",
+  "group": "DIGI-WAV",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "DIGI-WAV: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/DIGI-WAV/31-FILT-FILT-2.png",
+  "group": "DIGI-WAV",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "DIGI-WAV: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/DIGI-WAV/32-FILT-FILT-3.png",
+  "group": "DIGI-WAV",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "DIGI-WAV: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/DIGI-WAV/40-FX-FX-1.png",
+  "group": "DIGI-WAV",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "DIGI-WAV: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/DIGI-WAV/41-FX-DELAY-2.png",
+  "group": "DIGI-WAV",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "DIGI-WAV: FX page 2 (DELAY)"
+ },
+ {
+  "file": "machines/DIGI-WAV/42-FX-DSTR-3.png",
+  "group": "DIGI-WAV",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "DIGI-WAV: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/DIGI-WAV/43-FX-MOD-4.png",
+  "group": "DIGI-WAV",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "DIGI-WAV: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/DIGI-WAV/50-LFO-LFO1-1.png",
+  "group": "DIGI-WAV",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "DIGI-WAV: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/DIGI-WAV/51-LFO-LFO2-2.png",
+  "group": "DIGI-WAV",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "DIGI-WAV: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/DIGI-WAV/52-LFO-LFO3-3.png",
+  "group": "DIGI-WAV",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "DIGI-WAV: LFO page 3 (LFO3)"
+ },
+ {
+  "file": "machines/DIGI-WAV/53-LFO-LFO1+-4.png",
+  "group": "DIGI-WAV",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "DIGI-WAV: LFO page 4 (LFO1+)"
+ },
+ {
+  "file": "machines/DIGI-WAV/54-LFO-LFO2+-5.png",
+  "group": "DIGI-WAV",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "DIGI-WAV: LFO page 5 (LFO2+)"
+ },
+ {
+  "file": "machines/DIGI-WAV/55-LFO-LFO3+-6.png",
+  "group": "DIGI-WAV",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "DIGI-WAV: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/DIGI-WAV/60-ARP-ARP-1.png",
+  "group": "DIGI-WAV",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "DIGI-WAV: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/DIGI-WAV/61-ARP-GRIDS-2.png",
+  "group": "DIGI-WAV",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "DIGI-WAV: ARP page 2 (GRIDS)"
+ },
+ {
+  "file": "machines/DIGI-WAV/62-ARP-LANES-3.png",
+  "group": "DIGI-WAV",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "DIGI-WAV: ARP page 3 (LANES)"
+ },
+ {
+  "file": "machines/VOX-6/00-HOME-HOME-1.png",
+  "group": "VOX-6",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "VOX-6: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/VOX-6/01-HOME-HOME-2.png",
+  "group": "VOX-6",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "VOX-6: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/VOX-6/10-SYN-SYN-1.png",
+  "group": "VOX-6",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "VOX-6: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/VOX-6/11-SYN-SYN-2.png",
+  "group": "VOX-6",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "VOX-6: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/VOX-6/12-SYN-SND-3.png",
+  "group": "VOX-6",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "VOX-6: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/VOX-6/20-AMP-AMP-1.png",
+  "group": "VOX-6",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "VOX-6: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/VOX-6/21-AMP-AMP-2.png",
+  "group": "VOX-6",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "VOX-6: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/VOX-6/22-AMP-AMP-3.png",
+  "group": "VOX-6",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "VOX-6: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/VOX-6/30-FILT-FILT-1.png",
+  "group": "VOX-6",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "VOX-6: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/VOX-6/31-FILT-FILT-2.png",
+  "group": "VOX-6",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "VOX-6: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/VOX-6/32-FILT-FILT-3.png",
+  "group": "VOX-6",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "VOX-6: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/VOX-6/40-FX-FX-1.png",
+  "group": "VOX-6",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "VOX-6: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/VOX-6/41-FX-DELAY-2.png",
+  "group": "VOX-6",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "VOX-6: FX page 2 (DELAY)"
+ },
+ {
+  "file": "machines/VOX-6/42-FX-DSTR-3.png",
+  "group": "VOX-6",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "VOX-6: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/VOX-6/43-FX-MOD-4.png",
+  "group": "VOX-6",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "VOX-6: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/VOX-6/50-LFO-LFO1-1.png",
+  "group": "VOX-6",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "VOX-6: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/VOX-6/51-LFO-LFO2-2.png",
+  "group": "VOX-6",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "VOX-6: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/VOX-6/52-LFO-LFO3-3.png",
+  "group": "VOX-6",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "VOX-6: LFO page 3 (LFO3)"
+ },
+ {
+  "file": "machines/VOX-6/53-LFO-LFO1+-4.png",
+  "group": "VOX-6",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "VOX-6: LFO page 4 (LFO1+)"
+ },
+ {
+  "file": "machines/VOX-6/54-LFO-LFO2+-5.png",
+  "group": "VOX-6",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "VOX-6: LFO page 5 (LFO2+)"
+ },
+ {
+  "file": "machines/VOX-6/55-LFO-LFO3+-6.png",
+  "group": "VOX-6",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "VOX-6: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/VOX-6/60-ARP-ARP-1.png",
+  "group": "VOX-6",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "VOX-6: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/VOX-6/61-ARP-GRIDS-2.png",
+  "group": "VOX-6",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "VOX-6: ARP page 2 (GRIDS)"
+ },
+ {
+  "file": "machines/VOX-6/62-ARP-LANES-3.png",
+  "group": "VOX-6",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "VOX-6: ARP page 3 (LANES)"
+ },
+ {
+  "file": "machines/FM+PAR/00-HOME-HOME-1.png",
+  "group": "FM+PAR",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "FM+PAR: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/FM+PAR/01-HOME-HOME-2.png",
+  "group": "FM+PAR",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "FM+PAR: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/FM+PAR/10-SYN-SYN-1.png",
+  "group": "FM+PAR",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "FM+PAR: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/FM+PAR/11-SYN-SYN-2.png",
+  "group": "FM+PAR",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "FM+PAR: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/FM+PAR/12-SYN-SND-3.png",
+  "group": "FM+PAR",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "FM+PAR: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/FM+PAR/20-AMP-AMP-1.png",
+  "group": "FM+PAR",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "FM+PAR: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/FM+PAR/21-AMP-AMP-2.png",
+  "group": "FM+PAR",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "FM+PAR: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/FM+PAR/22-AMP-AMP-3.png",
+  "group": "FM+PAR",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "FM+PAR: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/FM+PAR/30-FILT-FILT-1.png",
+  "group": "FM+PAR",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "FM+PAR: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/FM+PAR/31-FILT-FILT-2.png",
+  "group": "FM+PAR",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "FM+PAR: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/FM+PAR/32-FILT-FILT-3.png",
+  "group": "FM+PAR",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "FM+PAR: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/FM+PAR/40-FX-FX-1.png",
+  "group": "FM+PAR",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "FM+PAR: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/FM+PAR/41-FX-DELAY-2.png",
+  "group": "FM+PAR",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "FM+PAR: FX page 2 (DELAY)"
+ },
+ {
+  "file": "machines/FM+PAR/42-FX-DSTR-3.png",
+  "group": "FM+PAR",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "FM+PAR: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/FM+PAR/43-FX-MOD-4.png",
+  "group": "FM+PAR",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "FM+PAR: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/FM+PAR/50-LFO-LFO1-1.png",
+  "group": "FM+PAR",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "FM+PAR: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/FM+PAR/51-LFO-LFO2-2.png",
+  "group": "FM+PAR",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "FM+PAR: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/FM+PAR/52-LFO-LFO3-3.png",
+  "group": "FM+PAR",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "FM+PAR: LFO page 3 (LFO3)"
+ },
+ {
+  "file": "machines/FM+PAR/53-LFO-LFO1+-4.png",
+  "group": "FM+PAR",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "FM+PAR: LFO page 4 (LFO1+)"
+ },
+ {
+  "file": "machines/FM+PAR/54-LFO-LFO2+-5.png",
+  "group": "FM+PAR",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "FM+PAR: LFO page 5 (LFO2+)"
+ },
+ {
+  "file": "machines/FM+PAR/55-LFO-LFO3+-6.png",
+  "group": "FM+PAR",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "FM+PAR: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/FM+PAR/60-ARP-ARP-1.png",
+  "group": "FM+PAR",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "FM+PAR: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/FM+PAR/61-ARP-GRIDS-2.png",
+  "group": "FM+PAR",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "FM+PAR: ARP page 2 (GRIDS)"
+ },
+ {
+  "file": "machines/FM+PAR/62-ARP-LANES-3.png",
+  "group": "FM+PAR",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "FM+PAR: ARP page 3 (LANES)"
+ },
+ {
+  "file": "machines/SWAV-PUL/00-HOME-HOME-1.png",
+  "group": "SWAV-PUL",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "SWAV-PUL: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/SWAV-PUL/01-HOME-HOME-2.png",
+  "group": "SWAV-PUL",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "SWAV-PUL: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/SWAV-PUL/10-SYN-SYN-1.png",
+  "group": "SWAV-PUL",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "SWAV-PUL: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/SWAV-PUL/11-SYN-SYN-2.png",
+  "group": "SWAV-PUL",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "SWAV-PUL: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/SWAV-PUL/12-SYN-SND-3.png",
+  "group": "SWAV-PUL",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "SWAV-PUL: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/SWAV-PUL/20-AMP-AMP-1.png",
+  "group": "SWAV-PUL",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "SWAV-PUL: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/SWAV-PUL/21-AMP-AMP-2.png",
+  "group": "SWAV-PUL",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "SWAV-PUL: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/SWAV-PUL/22-AMP-AMP-3.png",
+  "group": "SWAV-PUL",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "SWAV-PUL: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/SWAV-PUL/30-FILT-FILT-1.png",
+  "group": "SWAV-PUL",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "SWAV-PUL: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/SWAV-PUL/31-FILT-FILT-2.png",
+  "group": "SWAV-PUL",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "SWAV-PUL: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/SWAV-PUL/32-FILT-FILT-3.png",
+  "group": "SWAV-PUL",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "SWAV-PUL: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/SWAV-PUL/40-FX-FX-1.png",
+  "group": "SWAV-PUL",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "SWAV-PUL: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/SWAV-PUL/41-FX-DELAY-2.png",
+  "group": "SWAV-PUL",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "SWAV-PUL: FX page 2 (DELAY)"
+ },
+ {
+  "file": "machines/SWAV-PUL/42-FX-DSTR-3.png",
+  "group": "SWAV-PUL",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "SWAV-PUL: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/SWAV-PUL/43-FX-MOD-4.png",
+  "group": "SWAV-PUL",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "SWAV-PUL: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/SWAV-PUL/50-LFO-LFO1-1.png",
+  "group": "SWAV-PUL",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "SWAV-PUL: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/SWAV-PUL/52-LFO-LFO3-3.png",
+  "group": "SWAV-PUL",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "SWAV-PUL: LFO page 3 (LFO3)"
+ },
+ {
+  "file": "machines/SWAV-PUL/54-LFO-LFO2+-5.png",
+  "group": "SWAV-PUL",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "SWAV-PUL: LFO page 5 (LFO2+)"
+ },
+ {
+  "file": "machines/SWAV-PUL/55-LFO-LFO3+-6.png",
+  "group": "SWAV-PUL",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "SWAV-PUL: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/SWAV-PUL/60-ARP-ARP-1.png",
+  "group": "SWAV-PUL",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "SWAV-PUL: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/SWAV-PUL/61-ARP-GRIDS-2.png",
+  "group": "SWAV-PUL",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "SWAV-PUL: ARP page 2 (GRIDS)"
+ },
+ {
+  "file": "machines/FX-CHORS/00-HOME-HOME-1.png",
+  "group": "FX-CHORS",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "FX-CHORS: HOME page 1 (HOME); same on FX-DYNMX"
+ },
+ {
+  "file": "machines/FX-CHORS/01-HOME-HOME-2.png",
+  "group": "FX-CHORS",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "FX-CHORS: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/FX-CHORS/10-SYN-SYN-1.png",
+  "group": "FX-CHORS",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "FX-CHORS: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/FX-CHORS/11-SYN-SYN-2.png",
+  "group": "FX-CHORS",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "FX-CHORS: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/FX-CHORS/12-SYN-SND-3.png",
+  "group": "FX-CHORS",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "FX-CHORS: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/FX-CHORS/20-AMP-AMP-1.png",
+  "group": "FX-CHORS",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "FX-CHORS: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/FX-CHORS/21-AMP-AMP-2.png",
+  "group": "FX-CHORS",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "FX-CHORS: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/FX-CHORS/22-AMP-AMP-3.png",
+  "group": "FX-CHORS",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "FX-CHORS: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/FX-CHORS/30-FILT-FILT-1.png",
+  "group": "FX-CHORS",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "FX-CHORS: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/FX-CHORS/31-FILT-FILT-2.png",
+  "group": "FX-CHORS",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "FX-CHORS: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/FX-CHORS/32-FILT-FILT-3.png",
+  "group": "FX-CHORS",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "FX-CHORS: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/FX-CHORS/40-FX-FX-1.png",
+  "group": "FX-CHORS",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "FX-CHORS: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/FX-CHORS/41-FX-DELAY-2.png",
+  "group": "FX-CHORS",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "FX-CHORS: FX page 2 (DELAY); same on FX-DYNMX"
+ },
+ {
+  "file": "machines/FX-CHORS/42-FX-DSTR-3.png",
+  "group": "FX-CHORS",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "FX-CHORS: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/FX-CHORS/43-FX-MOD-4.png",
+  "group": "FX-CHORS",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "FX-CHORS: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/FX-CHORS/50-LFO-LFO1-1.png",
+  "group": "FX-CHORS",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "FX-CHORS: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/FX-CHORS/51-LFO-LFO2-2.png",
+  "group": "FX-CHORS",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "FX-CHORS: LFO page 2 (LFO2); same on FX-DYNMX"
+ },
+ {
+  "file": "machines/FX-CHORS/52-LFO-LFO3-3.png",
+  "group": "FX-CHORS",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "FX-CHORS: LFO page 3 (LFO3); same on FX-DYNMX"
+ },
+ {
+  "file": "machines/FX-CHORS/53-LFO-LFO1+-4.png",
+  "group": "FX-CHORS",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "FX-CHORS: LFO page 4 (LFO1+)"
+ },
+ {
+  "file": "machines/FX-CHORS/54-LFO-LFO2+-5.png",
+  "group": "FX-CHORS",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "FX-CHORS: LFO page 5 (LFO2+); same on FX-DYNMX"
+ },
+ {
+  "file": "machines/FX-CHORS/55-LFO-LFO3+-6.png",
+  "group": "FX-CHORS",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "FX-CHORS: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/FX-CHORS/60-ARP-ARP-1.png",
+  "group": "FX-CHORS",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "FX-CHORS: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/FX-CHORS/61-ARP-GRIDS-2.png",
+  "group": "FX-CHORS",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "FX-CHORS: ARP page 2 (GRIDS); same on FX-DYNMX"
+ },
+ {
+  "file": "machines/FX-CHORS/62-ARP-LANES-3.png",
+  "group": "FX-CHORS",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "FX-CHORS: ARP page 3 (LANES)"
+ },
+ {
+  "file": "machines/FX-RING/00-HOME-HOME-1.png",
+  "group": "FX-RING",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "FX-RING: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/FX-RING/01-HOME-HOME-2.png",
+  "group": "FX-RING",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "FX-RING: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/FX-RING/10-SYN-SYN-1.png",
+  "group": "FX-RING",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "FX-RING: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/FX-RING/11-SYN-SYN-2.png",
+  "group": "FX-RING",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "FX-RING: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/FX-RING/12-SYN-SND-3.png",
+  "group": "FX-RING",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "FX-RING: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/FX-RING/20-AMP-AMP-1.png",
+  "group": "FX-RING",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "FX-RING: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/FX-RING/21-AMP-AMP-2.png",
+  "group": "FX-RING",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "FX-RING: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/FX-RING/22-AMP-AMP-3.png",
+  "group": "FX-RING",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "FX-RING: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/FX-RING/30-FILT-FILT-1.png",
+  "group": "FX-RING",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "FX-RING: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/FX-RING/31-FILT-FILT-2.png",
+  "group": "FX-RING",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "FX-RING: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/FX-RING/32-FILT-FILT-3.png",
+  "group": "FX-RING",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "FX-RING: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/FX-RING/40-FX-FX-1.png",
+  "group": "FX-RING",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "FX-RING: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/FX-RING/41-FX-DELAY-2.png",
+  "group": "FX-RING",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "FX-RING: FX page 2 (DELAY)"
+ },
+ {
+  "file": "machines/FX-RING/42-FX-DSTR-3.png",
+  "group": "FX-RING",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "FX-RING: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/FX-RING/43-FX-MOD-4.png",
+  "group": "FX-RING",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "FX-RING: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/FX-RING/50-LFO-LFO1-1.png",
+  "group": "FX-RING",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "FX-RING: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/FX-RING/51-LFO-LFO2-2.png",
+  "group": "FX-RING",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "FX-RING: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/FX-RING/52-LFO-LFO3-3.png",
+  "group": "FX-RING",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "FX-RING: LFO page 3 (LFO3)"
+ },
+ {
+  "file": "machines/FX-RING/53-LFO-LFO1+-4.png",
+  "group": "FX-RING",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "FX-RING: LFO page 4 (LFO1+)"
+ },
+ {
+  "file": "machines/FX-RING/54-LFO-LFO2+-5.png",
+  "group": "FX-RING",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "FX-RING: LFO page 5 (LFO2+)"
+ },
+ {
+  "file": "machines/FX-RING/55-LFO-LFO3+-6.png",
+  "group": "FX-RING",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "FX-RING: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/FX-RING/60-ARP-ARP-1.png",
+  "group": "FX-RING",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "FX-RING: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/FX-RING/61-ARP-GRIDS-2.png",
+  "group": "FX-RING",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "FX-RING: ARP page 2 (GRIDS)"
+ },
+ {
+  "file": "machines/FX-RING/62-ARP-LANES-3.png",
+  "group": "FX-RING",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "FX-RING: ARP page 3 (LANES)"
+ },
+ {
+  "file": "machines/FX-DYNMX/01-HOME-HOME-2.png",
+  "group": "FX-DYNMX",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "FX-DYNMX: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/FX-DYNMX/10-SYN-SYN-1.png",
+  "group": "FX-DYNMX",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "FX-DYNMX: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/FX-DYNMX/11-SYN-SYN-2.png",
+  "group": "FX-DYNMX",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "FX-DYNMX: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/FX-DYNMX/12-SYN-SND-3.png",
+  "group": "FX-DYNMX",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "FX-DYNMX: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/FX-DYNMX/20-AMP-AMP-1.png",
+  "group": "FX-DYNMX",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "FX-DYNMX: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/FX-DYNMX/21-AMP-AMP-2.png",
+  "group": "FX-DYNMX",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "FX-DYNMX: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/FX-DYNMX/22-AMP-AMP-3.png",
+  "group": "FX-DYNMX",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "FX-DYNMX: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/FX-DYNMX/30-FILT-FILT-1.png",
+  "group": "FX-DYNMX",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "FX-DYNMX: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/FX-DYNMX/31-FILT-FILT-2.png",
+  "group": "FX-DYNMX",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "FX-DYNMX: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/FX-DYNMX/32-FILT-FILT-3.png",
+  "group": "FX-DYNMX",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "FX-DYNMX: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/FX-DYNMX/40-FX-FX-1.png",
+  "group": "FX-DYNMX",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "FX-DYNMX: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/FX-DYNMX/42-FX-DSTR-3.png",
+  "group": "FX-DYNMX",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "FX-DYNMX: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/FX-DYNMX/43-FX-MOD-4.png",
+  "group": "FX-DYNMX",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "FX-DYNMX: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/FX-DYNMX/50-LFO-LFO1-1.png",
+  "group": "FX-DYNMX",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "FX-DYNMX: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/FX-DYNMX/53-LFO-LFO1+-4.png",
+  "group": "FX-DYNMX",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "FX-DYNMX: LFO page 4 (LFO1+)"
+ },
+ {
+  "file": "machines/FX-DYNMX/55-LFO-LFO3+-6.png",
+  "group": "FX-DYNMX",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "FX-DYNMX: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/FX-DYNMX/60-ARP-ARP-1.png",
+  "group": "FX-DYNMX",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "FX-DYNMX: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/FX-DYNMX/62-ARP-LANES-3.png",
+  "group": "FX-DYNMX",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "FX-DYNMX: ARP page 3 (LANES)"
+ },
+ {
+  "file": "machines/GND-NOIS/00-HOME-HOME-1.png",
+  "group": "GND-NOIS",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "GND-NOIS: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/GND-NOIS/01-HOME-HOME-2.png",
+  "group": "GND-NOIS",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "GND-NOIS: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/GND-NOIS/10-SYN-SYN-1.png",
+  "group": "GND-NOIS",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "GND-NOIS: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/GND-NOIS/11-SYN-SYN-2.png",
+  "group": "GND-NOIS",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "GND-NOIS: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/GND-NOIS/12-SYN-SND-3.png",
+  "group": "GND-NOIS",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "GND-NOIS: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/GND-NOIS/20-AMP-AMP-1.png",
+  "group": "GND-NOIS",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "GND-NOIS: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/GND-NOIS/21-AMP-AMP-2.png",
+  "group": "GND-NOIS",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "GND-NOIS: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/GND-NOIS/22-AMP-AMP-3.png",
+  "group": "GND-NOIS",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "GND-NOIS: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/GND-NOIS/30-FILT-FILT-1.png",
+  "group": "GND-NOIS",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "GND-NOIS: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/GND-NOIS/31-FILT-FILT-2.png",
+  "group": "GND-NOIS",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "GND-NOIS: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/GND-NOIS/32-FILT-FILT-3.png",
+  "group": "GND-NOIS",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "GND-NOIS: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/GND-NOIS/40-FX-FX-1.png",
+  "group": "GND-NOIS",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "GND-NOIS: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/GND-NOIS/41-FX-DELAY-2.png",
+  "group": "GND-NOIS",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "GND-NOIS: FX page 2 (DELAY)"
+ },
+ {
+  "file": "machines/GND-NOIS/42-FX-DSTR-3.png",
+  "group": "GND-NOIS",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "GND-NOIS: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/GND-NOIS/43-FX-MOD-4.png",
+  "group": "GND-NOIS",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "GND-NOIS: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/GND-NOIS/50-LFO-LFO1-1.png",
+  "group": "GND-NOIS",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "GND-NOIS: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/GND-NOIS/51-LFO-LFO2-2.png",
+  "group": "GND-NOIS",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "GND-NOIS: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/GND-NOIS/52-LFO-LFO3-3.png",
+  "group": "GND-NOIS",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "GND-NOIS: LFO page 3 (LFO3)"
+ },
+ {
+  "file": "machines/GND-NOIS/54-LFO-LFO2+-5.png",
+  "group": "GND-NOIS",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "GND-NOIS: LFO page 5 (LFO2+)"
+ },
+ {
+  "file": "machines/GND-NOIS/55-LFO-LFO3+-6.png",
+  "group": "GND-NOIS",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "GND-NOIS: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/GND-NOIS/60-ARP-ARP-1.png",
+  "group": "GND-NOIS",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "GND-NOIS: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/GND-NOIS/61-ARP-GRIDS-2.png",
+  "group": "GND-NOIS",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "GND-NOIS: ARP page 2 (GRIDS)"
+ },
+ {
+  "file": "machines/DRM-KICK/00-HOME-HOME-1.png",
+  "group": "DRM-KICK",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "DRM-KICK: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/DRM-KICK/01-HOME-HOME-2.png",
+  "group": "DRM-KICK",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "DRM-KICK: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/DRM-KICK/10-SYN-SYN-1.png",
+  "group": "DRM-KICK",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "DRM-KICK: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/DRM-KICK/11-SYN-SYN-2.png",
+  "group": "DRM-KICK",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "DRM-KICK: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/DRM-KICK/12-SYN-SND-3.png",
+  "group": "DRM-KICK",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "DRM-KICK: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/DRM-KICK/20-AMP-AMP-1.png",
+  "group": "DRM-KICK",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "DRM-KICK: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/DRM-KICK/21-AMP-AMP-2.png",
+  "group": "DRM-KICK",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "DRM-KICK: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/DRM-KICK/22-AMP-AMP-3.png",
+  "group": "DRM-KICK",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "DRM-KICK: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/DRM-KICK/30-FILT-FILT-1.png",
+  "group": "DRM-KICK",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "DRM-KICK: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/DRM-KICK/31-FILT-FILT-2.png",
+  "group": "DRM-KICK",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "DRM-KICK: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/DRM-KICK/32-FILT-FILT-3.png",
+  "group": "DRM-KICK",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "DRM-KICK: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/DRM-KICK/40-FX-FX-1.png",
+  "group": "DRM-KICK",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "DRM-KICK: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/DRM-KICK/41-FX-DELAY-2.png",
+  "group": "DRM-KICK",
+  "page": "FX",
+  "label": "DELAY",
+  "sub": 2,
+  "caption": "DRM-KICK: FX page 2 (DELAY); same on DRM-CYMB, DRM-HATS, DRM-SNAR"
+ },
+ {
+  "file": "machines/DRM-KICK/42-FX-DSTR-3.png",
+  "group": "DRM-KICK",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "DRM-KICK: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/DRM-KICK/43-FX-MOD-4.png",
+  "group": "DRM-KICK",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "DRM-KICK: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/DRM-KICK/50-LFO-LFO1-1.png",
+  "group": "DRM-KICK",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "DRM-KICK: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/DRM-KICK/51-LFO-LFO2-2.png",
+  "group": "DRM-KICK",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "DRM-KICK: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/DRM-KICK/52-LFO-LFO3-3.png",
+  "group": "DRM-KICK",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "DRM-KICK: LFO page 3 (LFO3)"
+ },
+ {
+  "file": "machines/DRM-KICK/53-LFO-LFO1+-4.png",
+  "group": "DRM-KICK",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "DRM-KICK: LFO page 4 (LFO1+); same on DRM-SNAR"
+ },
+ {
+  "file": "machines/DRM-KICK/54-LFO-LFO2+-5.png",
+  "group": "DRM-KICK",
+  "page": "LFO",
+  "label": "LFO2+",
+  "sub": 5,
+  "caption": "DRM-KICK: LFO page 5 (LFO2+); same on DRM-CYMB, DRM-HATS, DRM-SNAR"
+ },
+ {
+  "file": "machines/DRM-KICK/55-LFO-LFO3+-6.png",
+  "group": "DRM-KICK",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "DRM-KICK: LFO page 6 (LFO3+)"
+ },
+ {
+  "file": "machines/DRM-KICK/60-ARP-ARP-1.png",
+  "group": "DRM-KICK",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "DRM-KICK: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/DRM-KICK/61-ARP-GRIDS-2.png",
+  "group": "DRM-KICK",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "DRM-KICK: ARP page 2 (GRIDS)"
+ },
+ {
+  "file": "machines/DRM-KICK/62-ARP-LANES-3.png",
+  "group": "DRM-KICK",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "DRM-KICK: ARP page 3 (LANES); same on DRM-SNAR"
+ },
+ {
+  "file": "machines/DRM-SNAR/00-HOME-HOME-1.png",
+  "group": "DRM-SNAR",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "DRM-SNAR: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/DRM-SNAR/01-HOME-HOME-2.png",
+  "group": "DRM-SNAR",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "DRM-SNAR: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/DRM-SNAR/10-SYN-SYN-1.png",
+  "group": "DRM-SNAR",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "DRM-SNAR: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/DRM-SNAR/11-SYN-SYN-2.png",
+  "group": "DRM-SNAR",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "DRM-SNAR: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/DRM-SNAR/12-SYN-SND-3.png",
+  "group": "DRM-SNAR",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "DRM-SNAR: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/DRM-SNAR/20-AMP-AMP-1.png",
+  "group": "DRM-SNAR",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "DRM-SNAR: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/DRM-SNAR/21-AMP-AMP-2.png",
+  "group": "DRM-SNAR",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "DRM-SNAR: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/DRM-SNAR/22-AMP-AMP-3.png",
+  "group": "DRM-SNAR",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "DRM-SNAR: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/DRM-SNAR/30-FILT-FILT-1.png",
+  "group": "DRM-SNAR",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "DRM-SNAR: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/DRM-SNAR/31-FILT-FILT-2.png",
+  "group": "DRM-SNAR",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "DRM-SNAR: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/DRM-SNAR/32-FILT-FILT-3.png",
+  "group": "DRM-SNAR",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "DRM-SNAR: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/DRM-SNAR/40-FX-FX-1.png",
+  "group": "DRM-SNAR",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "DRM-SNAR: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/DRM-SNAR/42-FX-DSTR-3.png",
+  "group": "DRM-SNAR",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "DRM-SNAR: FX page 3 (DSTR)"
+ },
+ {
+  "file": "machines/DRM-SNAR/43-FX-MOD-4.png",
+  "group": "DRM-SNAR",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "DRM-SNAR: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/DRM-SNAR/50-LFO-LFO1-1.png",
+  "group": "DRM-SNAR",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "DRM-SNAR: LFO page 1 (LFO1); same on DRM-CYMB"
+ },
+ {
+  "file": "machines/DRM-SNAR/51-LFO-LFO2-2.png",
+  "group": "DRM-SNAR",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "DRM-SNAR: LFO page 2 (LFO2); same on DRM-HATS"
+ },
+ {
+  "file": "machines/DRM-SNAR/52-LFO-LFO3-3.png",
+  "group": "DRM-SNAR",
+  "page": "LFO",
+  "label": "LFO3",
+  "sub": 3,
+  "caption": "DRM-SNAR: LFO page 3 (LFO3); same on DRM-CYMB, DRM-HATS"
+ },
+ {
+  "file": "machines/DRM-SNAR/55-LFO-LFO3+-6.png",
+  "group": "DRM-SNAR",
+  "page": "LFO",
+  "label": "LFO3+",
+  "sub": 6,
+  "caption": "DRM-SNAR: LFO page 6 (LFO3+); same on DRM-CYMB, DRM-HATS"
+ },
+ {
+  "file": "machines/DRM-SNAR/60-ARP-ARP-1.png",
+  "group": "DRM-SNAR",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "DRM-SNAR: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/DRM-SNAR/61-ARP-GRIDS-2.png",
+  "group": "DRM-SNAR",
+  "page": "ARP",
+  "label": "GRIDS",
+  "sub": 2,
+  "caption": "DRM-SNAR: ARP page 2 (GRIDS); same on DRM-CYMB, DRM-HATS"
+ },
+ {
+  "file": "machines/DRM-HATS/00-HOME-HOME-1.png",
+  "group": "DRM-HATS",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "DRM-HATS: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/DRM-HATS/01-HOME-HOME-2.png",
+  "group": "DRM-HATS",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "DRM-HATS: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/DRM-HATS/10-SYN-SYN-1.png",
+  "group": "DRM-HATS",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "DRM-HATS: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/DRM-HATS/11-SYN-SYN-2.png",
+  "group": "DRM-HATS",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "DRM-HATS: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/DRM-HATS/12-SYN-SND-3.png",
+  "group": "DRM-HATS",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "DRM-HATS: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/DRM-HATS/20-AMP-AMP-1.png",
+  "group": "DRM-HATS",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "DRM-HATS: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/DRM-HATS/21-AMP-AMP-2.png",
+  "group": "DRM-HATS",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "DRM-HATS: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/DRM-HATS/22-AMP-AMP-3.png",
+  "group": "DRM-HATS",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "DRM-HATS: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/DRM-HATS/30-FILT-FILT-1.png",
+  "group": "DRM-HATS",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "DRM-HATS: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/DRM-HATS/31-FILT-FILT-2.png",
+  "group": "DRM-HATS",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "DRM-HATS: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/DRM-HATS/32-FILT-FILT-3.png",
+  "group": "DRM-HATS",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "DRM-HATS: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/DRM-HATS/40-FX-FX-1.png",
+  "group": "DRM-HATS",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "DRM-HATS: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/DRM-HATS/42-FX-DSTR-3.png",
+  "group": "DRM-HATS",
+  "page": "FX",
+  "label": "DSTR",
+  "sub": 3,
+  "caption": "DRM-HATS: FX page 3 (DSTR); same on DRM-CYMB"
+ },
+ {
+  "file": "machines/DRM-HATS/43-FX-MOD-4.png",
+  "group": "DRM-HATS",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "DRM-HATS: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/DRM-HATS/50-LFO-LFO1-1.png",
+  "group": "DRM-HATS",
+  "page": "LFO",
+  "label": "LFO1",
+  "sub": 1,
+  "caption": "DRM-HATS: LFO page 1 (LFO1)"
+ },
+ {
+  "file": "machines/DRM-HATS/53-LFO-LFO1+-4.png",
+  "group": "DRM-HATS",
+  "page": "LFO",
+  "label": "LFO1+",
+  "sub": 4,
+  "caption": "DRM-HATS: LFO page 4 (LFO1+); same on DRM-CYMB"
+ },
+ {
+  "file": "machines/DRM-HATS/60-ARP-ARP-1.png",
+  "group": "DRM-HATS",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "DRM-HATS: ARP page 1 (ARP)"
+ },
+ {
+  "file": "machines/DRM-HATS/62-ARP-LANES-3.png",
+  "group": "DRM-HATS",
+  "page": "ARP",
+  "label": "LANES",
+  "sub": 3,
+  "caption": "DRM-HATS: ARP page 3 (LANES); same on DRM-CYMB"
+ },
+ {
+  "file": "machines/DRM-CYMB/00-HOME-HOME-1.png",
+  "group": "DRM-CYMB",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 1,
+  "caption": "DRM-CYMB: HOME page 1 (HOME)"
+ },
+ {
+  "file": "machines/DRM-CYMB/01-HOME-HOME-2.png",
+  "group": "DRM-CYMB",
+  "page": "HOME",
+  "label": "HOME",
+  "sub": 2,
+  "caption": "DRM-CYMB: HOME page 2 (HOME)"
+ },
+ {
+  "file": "machines/DRM-CYMB/10-SYN-SYN-1.png",
+  "group": "DRM-CYMB",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 1,
+  "caption": "DRM-CYMB: SYN page 1 (SYN)"
+ },
+ {
+  "file": "machines/DRM-CYMB/11-SYN-SYN-2.png",
+  "group": "DRM-CYMB",
+  "page": "SYN",
+  "label": "SYN",
+  "sub": 2,
+  "caption": "DRM-CYMB: SYN page 2 (SYN)"
+ },
+ {
+  "file": "machines/DRM-CYMB/12-SYN-SND-3.png",
+  "group": "DRM-CYMB",
+  "page": "SYN",
+  "label": "SND",
+  "sub": 3,
+  "caption": "DRM-CYMB: SYN page 3 (SND)"
+ },
+ {
+  "file": "machines/DRM-CYMB/20-AMP-AMP-1.png",
+  "group": "DRM-CYMB",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 1,
+  "caption": "DRM-CYMB: AMP page 1 (AMP)"
+ },
+ {
+  "file": "machines/DRM-CYMB/21-AMP-AMP-2.png",
+  "group": "DRM-CYMB",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 2,
+  "caption": "DRM-CYMB: AMP page 2 (AMP)"
+ },
+ {
+  "file": "machines/DRM-CYMB/22-AMP-AMP-3.png",
+  "group": "DRM-CYMB",
+  "page": "AMP",
+  "label": "AMP",
+  "sub": 3,
+  "caption": "DRM-CYMB: AMP page 3 (AMP)"
+ },
+ {
+  "file": "machines/DRM-CYMB/30-FILT-FILT-1.png",
+  "group": "DRM-CYMB",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 1,
+  "caption": "DRM-CYMB: FILT page 1 (FILT)"
+ },
+ {
+  "file": "machines/DRM-CYMB/31-FILT-FILT-2.png",
+  "group": "DRM-CYMB",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 2,
+  "caption": "DRM-CYMB: FILT page 2 (FILT)"
+ },
+ {
+  "file": "machines/DRM-CYMB/32-FILT-FILT-3.png",
+  "group": "DRM-CYMB",
+  "page": "FILT",
+  "label": "FILT",
+  "sub": 3,
+  "caption": "DRM-CYMB: FILT page 3 (FILT)"
+ },
+ {
+  "file": "machines/DRM-CYMB/40-FX-FX-1.png",
+  "group": "DRM-CYMB",
+  "page": "FX",
+  "label": "FX",
+  "sub": 1,
+  "caption": "DRM-CYMB: FX page 1 (FX)"
+ },
+ {
+  "file": "machines/DRM-CYMB/43-FX-MOD-4.png",
+  "group": "DRM-CYMB",
+  "page": "FX",
+  "label": "MOD",
+  "sub": 4,
+  "caption": "DRM-CYMB: FX page 4 (MOD)"
+ },
+ {
+  "file": "machines/DRM-CYMB/51-LFO-LFO2-2.png",
+  "group": "DRM-CYMB",
+  "page": "LFO",
+  "label": "LFO2",
+  "sub": 2,
+  "caption": "DRM-CYMB: LFO page 2 (LFO2)"
+ },
+ {
+  "file": "machines/DRM-CYMB/60-ARP-ARP-1.png",
+  "group": "DRM-CYMB",
+  "page": "ARP",
+  "label": "ARP",
+  "sub": 1,
+  "caption": "DRM-CYMB: ARP page 1 (ARP)"
+ },
+ {
+  "file": "tour/00_boot.png",
+  "group": "tour",
+  "page": "",
+  "label": "00_boot",
+  "caption": "boot"
+ },
+ {
+  "file": "tour/01_home_stopped.png",
+  "group": "tour",
+  "page": "",
+  "label": "01_home_stopped",
+  "caption": "home stopped"
+ },
+ {
+  "file": "tour/02_home_playing.png",
+  "group": "tour",
+  "page": "",
+  "label": "02_home_playing",
+  "caption": "home playing"
+ },
+ {
+  "file": "tour/03_home_tempo_roll.png",
+  "group": "tour",
+  "page": "",
+  "label": "03_home_tempo_roll",
+  "caption": "home tempo roll"
+ },
+ {
+  "file": "tour/04_home_tempo.png",
+  "group": "tour",
+  "page": "",
+  "label": "04_home_tempo",
+  "caption": "home tempo"
+ },
+ {
+  "file": "tour/05_syn_card.png",
+  "group": "tour",
+  "page": "",
+  "label": "05_syn_card",
+  "caption": "syn card"
+ },
+ {
+  "file": "tour/06_syn_roll.png",
+  "group": "tour",
+  "page": "",
+  "label": "06_syn_roll",
+  "caption": "syn roll"
+ },
+ {
+  "file": "tour/07_syn_focus.png",
+  "group": "tour",
+  "page": "",
+  "label": "07_syn_focus",
+  "caption": "syn focus"
+ },
+ {
+  "file": "tour/08_amp_dissolve.png",
+  "group": "tour",
+  "page": "",
+  "label": "08_amp_dissolve",
+  "caption": "amp dissolve"
+ },
+ {
+  "file": "tour/09_amp.png",
+  "group": "tour",
+  "page": "",
+  "label": "09_amp",
+  "caption": "amp"
+ },
+ {
+  "file": "tour/09b_amp_swell.png",
+  "group": "tour",
+  "page": "",
+  "label": "09b_amp_swell",
+  "caption": "amp swell"
+ },
+ {
+  "file": "tour/10_filt.png",
+  "group": "tour",
+  "page": "",
+  "label": "10_filt",
+  "caption": "filt"
+ },
+ {
+  "file": "tour/11_fx_eq.png",
+  "group": "tour",
+  "page": "",
+  "label": "11_fx_eq",
+  "caption": "fx eq"
+ },
+ {
+  "file": "tour/12_fx_delay.png",
+  "group": "tour",
+  "page": "",
+  "label": "12_fx_delay",
+  "caption": "fx delay"
+ },
+ {
+  "file": "tour/13_fx_destroy.png",
+  "group": "tour",
+  "page": "",
+  "label": "13_fx_destroy",
+  "caption": "fx destroy"
+ },
+ {
+  "file": "tour/14_lfo.png",
+  "group": "tour",
+  "page": "",
+  "label": "14_lfo",
+  "caption": "lfo"
+ },
+ {
+  "file": "tour/14b_lfo_cycle.png",
+  "group": "tour",
+  "page": "",
+  "label": "14b_lfo_cycle",
+  "caption": "lfo cycle"
+ },
+ {
+  "file": "tour/15_glo_time.png",
+  "group": "tour",
+  "page": "",
+  "label": "15_glo_time",
+  "caption": "glo time"
+ },
+ {
+  "file": "tour/16_glo_bus.png",
+  "group": "tour",
+  "page": "",
+  "label": "16_glo_bus",
+  "caption": "glo bus"
+ },
+ {
+  "file": "tour/17a_grid_step_card.png",
+  "group": "tour",
+  "page": "",
+  "label": "17a_grid_step_card",
+  "caption": "grid step card"
+ },
+ {
+  "file": "tour/17b_grid_lock.png",
+  "group": "tour",
+  "page": "",
+  "label": "17b_grid_lock",
+  "caption": "grid lock"
+ },
+ {
+  "file": "tour/18_machine_glitch.png",
+  "group": "tour",
+  "page": "",
+  "label": "18_machine_glitch",
+  "caption": "machine glitch"
+ },
+ {
+  "file": "tour/19_machine_card.png",
+  "group": "tour",
+  "page": "",
+  "label": "19_machine_card",
+  "caption": "machine card"
+ },
+ {
+  "file": "tour/20_arp.png",
+  "group": "tour",
+  "page": "",
+  "label": "20_arp",
+  "caption": "arp"
+ },
+ {
+  "file": "tour/20b_arp_hold.png",
+  "group": "tour",
+  "page": "",
+  "label": "20b_arp_hold",
+  "caption": "arp hold"
+ },
+ {
+  "file": "tour/20c_grids.png",
+  "group": "tour",
+  "page": "",
+  "label": "20c_grids",
+  "caption": "grids"
+ },
+ {
+  "file": "tour/20d_lanes.png",
+  "group": "tour",
+  "page": "",
+  "label": "20d_lanes",
+  "caption": "lanes"
+ },
+ {
+  "file": "tour/21_set_light.png",
+  "group": "tour",
+  "page": "",
+  "label": "21_set_light",
+  "caption": "GLO > MIDI (named set light in the tour)"
+ },
+ {
+  "file": "tour/22_set_dark.png",
+  "group": "tour",
+  "page": "",
+  "label": "22_set_dark",
+  "caption": "GLO > MIDI, CHAN turned (named set dark in the tour)"
+ },
+ {
+  "file": "tour/23_home_dark.png",
+  "group": "tour",
+  "page": "",
+  "label": "23_home_dark",
+  "caption": "HOME on track 2 (named home dark in the tour)"
+ },
+ {
+  "file": "tour/24_syn_dark.png",
+  "group": "tour",
+  "page": "",
+  "label": "24_syn_dark",
+  "caption": "SYN, DRM-HATS (named syn dark in the tour)"
+ },
+ {
+  "file": "tour/25_syn_snd.png",
+  "group": "tour",
+  "page": "",
+  "label": "25_syn_snd",
+  "caption": "syn snd"
+ },
+ {
+  "file": "tour/26_snd_kick.png",
+  "group": "tour",
+  "page": "",
+  "label": "26_snd_kick",
+  "caption": "snd kick"
+ },
+ {
+  "file": "tour/26_syn_snd_dark.png",
+  "group": "tour",
+  "page": "",
+  "label": "26_syn_snd_dark",
+  "caption": "syn snd dark"
+ },
+ {
+  "file": "tour/27_glo_help.png",
+  "group": "tour",
+  "page": "",
+  "label": "27_glo_help",
+  "caption": "glo help"
+ },
+ {
+  "file": "tour/28_pads.png",
+  "group": "tour",
+  "page": "",
+  "label": "28_pads",
+  "caption": "pads"
+ },
+ {
+  "file": "tour/29_home_held.png",
+  "group": "tour",
+  "page": "",
+  "label": "29_home_held",
+  "caption": "home held"
+ },
+ {
+  "file": "tour/29b_catalogue.png",
+  "group": "tour",
+  "page": "",
+  "label": "29b_catalogue",
+  "caption": "catalogue"
+ },
+ {
+  "file": "tour/29c_seq_held.png",
+  "group": "tour",
+  "page": "",
+  "label": "29c_seq_held",
+  "caption": "seq held"
+ },
+ {
+  "file": "tour/29d_clear_ring.png",
+  "group": "tour",
+  "page": "",
+  "label": "29d_clear_ring",
+  "caption": "clear ring"
+ },
+ {
+  "file": "tour/29e_ask.png",
+  "group": "tour",
+  "page": "",
+  "label": "29e_ask",
+  "caption": "ask"
+ },
+ {
+  "file": "tour/29f_perform.png",
+  "group": "tour",
+  "page": "",
+  "label": "29f_perform",
+  "caption": "perform"
+ },
+ {
+  "file": "tour/29f_perform_b.png",
+  "group": "tour",
+  "page": "",
+  "label": "29f_perform_b",
+  "caption": "perform b"
+ },
+ {
+  "file": "tour/29f_perform_c.png",
+  "group": "tour",
+  "page": "",
+  "label": "29f_perform_c",
+  "caption": "perform c"
+ },
+ {
+  "file": "tour/29g_lfo_held.png",
+  "group": "tour",
+  "page": "",
+  "label": "29g_lfo_held",
+  "caption": "lfo held"
+ },
+ {
+  "file": "tour/29h_glo_map.png",
+  "group": "tour",
+  "page": "",
+  "label": "29h_glo_map",
+  "caption": "glo map"
+ },
+ {
+  "file": "tour/29i_seq_latched.png",
+  "group": "tour",
+  "page": "",
+  "label": "29i_seq_latched",
+  "caption": "seq latched"
+ },
+ {
+  "file": "tour/29j_play_card.png",
+  "group": "tour",
+  "page": "",
+  "label": "29j_play_card",
+  "caption": "play card"
+ },
+ {
+  "file": "tour/29k_mute_map.png",
+  "group": "tour",
+  "page": "",
+  "label": "29k_mute_map",
+  "caption": "mute map"
+ },
+ {
+  "file": "tour/29l_mute_pending.png",
+  "group": "tour",
+  "page": "",
+  "label": "29l_mute_pending",
+  "caption": "mute pending"
+ },
+ {
+  "file": "tour/29m_glo_play.png",
+  "group": "tour",
+  "page": "",
+  "label": "29m_glo_play",
+  "caption": "glo play"
+ },
+ {
+  "file": "tour/29p_perform_away.png",
+  "group": "tour",
+  "page": "",
+  "label": "29p_perform_away",
+  "caption": "perform away"
+ },
+ {
+  "file": "tour/29q_perform_peek.png",
+  "group": "tour",
+  "page": "",
+  "label": "29q_perform_peek",
+  "caption": "perform peek"
+ },
+ {
+  "file": "tour/30_grid_trig_types.png",
+  "group": "tour",
+  "page": "",
+  "label": "30_grid_trig_types",
+  "caption": "grid trig types"
+ },
+ {
+  "file": "tour/31_trig_filter.png",
+  "group": "tour",
+  "page": "",
+  "label": "31_trig_filter",
+  "caption": "trig filter"
+ },
+ {
+  "file": "tour/32_glo_in.png",
+  "group": "tour",
+  "page": "",
+  "label": "32_glo_in",
+  "caption": "glo in"
+ },
+ {
+  "file": "tour/33_home_lengths.png",
+  "group": "tour",
+  "page": "",
+  "label": "33_home_lengths",
+  "caption": "home lengths"
+ },
+ {
+  "file": "tour/34_home1_prob.png",
+  "group": "tour",
+  "page": "",
+  "label": "34_home1_prob",
+  "caption": "home1 prob"
+ },
+ {
+  "file": "tour/35_home2.png",
+  "group": "tour",
+  "page": "",
+  "label": "35_home2",
+  "caption": "home2"
+ },
+ {
+  "file": "tour/35b_home2_prob.png",
+  "group": "tour",
+  "page": "",
+  "label": "35b_home2_prob",
+  "caption": "home2 prob"
+ },
+ {
+  "file": "tour/36_glo_meter.png",
+  "group": "tour",
+  "page": "",
+  "label": "36_glo_meter",
+  "caption": "glo meter"
+ },
+ {
+  "file": "tour/37_cpu_full.png",
+  "group": "tour",
+  "page": "",
+  "label": "37_cpu_full",
+  "caption": "cpu full"
+ },
+ {
+  "file": "tour/37b_cpu_rest.png",
+  "group": "tour",
+  "page": "",
+  "label": "37b_cpu_rest",
+  "caption": "cpu rest"
+ },
+ {
+  "file": "tour/38_steps_notes.png",
+  "group": "tour",
+  "page": "",
+  "label": "38_steps_notes",
+  "caption": "steps notes"
+ },
+ {
+  "file": "tour/39_step_card.png",
+  "group": "tour",
+  "page": "",
+  "label": "39_step_card",
+  "caption": "step card"
+ },
+ {
+  "file": "tour/40_lfo_link.png",
+  "group": "tour",
+  "page": "",
+  "label": "40_lfo_link",
+  "caption": "lfo link"
+ },
+ {
+  "file": "tour/41_lfo_moved.png",
+  "group": "tour",
+  "page": "",
+  "label": "41_lfo_moved",
+  "caption": "lfo moved"
+ },
+ {
+  "file": "tour/42_glo_help.png",
+  "group": "tour",
+  "page": "",
+  "label": "42_glo_help",
+  "caption": "glo help"
+ },
+ {
+  "file": "tour/43_lfo_rows.png",
+  "group": "tour",
+  "page": "",
+  "label": "43_lfo_rows",
+  "caption": "lfo rows"
+ },
+ {
+  "file": "tour/44_amp_adsr.png",
+  "group": "tour",
+  "page": "",
+  "label": "44_amp_adsr",
+  "caption": "amp adsr"
+ },
+ {
+  "file": "tour/45_amp_chain.png",
+  "group": "tour",
+  "page": "",
+  "label": "45_amp_chain",
+  "caption": "amp chain"
+ },
+ {
+  "file": "tour/46_amp_hold.png",
+  "group": "tour",
+  "page": "",
+  "label": "46_amp_hold",
+  "caption": "amp hold"
+ },
+ {
+  "file": "tour/47_filt_adsr.png",
+  "group": "tour",
+  "page": "",
+  "label": "47_filt_adsr",
+  "caption": "filt adsr"
+ },
+ {
+  "file": "tour/48_filt_reach.png",
+  "group": "tour",
+  "page": "",
+  "label": "48_filt_reach",
+  "caption": "filt reach"
+ },
+ {
+  "file": "tour/49_arp_poly.png",
+  "group": "tour",
+  "page": "",
+  "label": "49_arp_poly",
+  "caption": "arp poly"
+ },
+ {
+  "file": "tour/50_arp_voic.png",
+  "group": "tour",
+  "page": "",
+  "label": "50_arp_voic",
+  "caption": "arp voic"
+ },
+ {
+  "file": "tour/51_home_poly.png",
+  "group": "tour",
+  "page": "",
+  "label": "51_home_poly",
+  "caption": "home poly"
+ },
+ {
+  "file": "tour/52_glo_play_poly.png",
+  "group": "tour",
+  "page": "",
+  "label": "52_glo_play_poly",
+  "caption": "glo play poly"
+ }
+]
